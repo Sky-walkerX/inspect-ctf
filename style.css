@@ -1,0 +1,341 @@
+/* CyberSec CTF Challenge Stylesheet */
+/* Author: Security Team */
+/* Version: 1.0 */
+
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
+    color: #00ff00;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 2px solid #00ff00;
+    margin-bottom: 30px;
+}
+
+.logo h1 {
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    color: #ff0080;
+    font-size: 0.9rem;
+    text-shadow: 0 0 5px #ff0080;
+}
+
+/* Navigation */
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav a {
+    color: #00ff00;
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    border: 1px solid #00ff00;
+    box-shadow: 0 0 10px #00ff00;
+    background: rgba(0, 255, 0, 0.1);
+}
+
+/* Terminal Styles */
+.terminal {
+    background: #000;
+    border: 2px solid #00ff00;
+    border-radius: 8px;
+    margin: 20px 0;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.terminal-header {
+    background: #00ff00;
+    color: #000;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+.terminal-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.control {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.close { background: #ff5f56; }
+.minimize { background: #ffbd2e; }
+.maximize { background: #27ca3f; }
+
+.terminal-body {
+    padding: 20px;
+    font-family: 'Courier New', monospace;
+    line-height: 1.6;
+}
+
+.terminal-line {
+    margin: 5px 0;
+    color: #00ff00;
+}
+
+.status-active {
+    color: #ff0080;
+    font-weight: bold;
+    text-shadow: 0 0 5px #ff0080;
+}
+
+.cursor {
+    margin-top: 15px;
+}
+
+.blink {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* Challenge Info Section */
+.challenge-info {
+    margin: 40px 0;
+}
+
+.challenge-info h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.info-card {
+    background: rgba(0, 255, 0, 0.05);
+    border: 1px solid #00ff00;
+    border-radius: 8px;
+    padding: 25px;
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+.info-card h3 {
+    color: #ff0080;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    text-shadow: 0 0 5px #ff0080;
+}
+
+.info-card p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.info-card ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.info-card li {
+    margin: 8px 0;
+}
+
+.difficulty {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.easy {
+    background: #28a745;
+    color: #fff;
+}
+
+/* Matrix Background Effect */
+.matrix-bg {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    margin: 40px 0;
+    background: rgba(0, 0, 0, 0.8);
+    border: 1px solid #00ff00;
+}
+
+.matrix-rain {
+    display: flex;
+    justify-content: space-around;
+    height: 100%;
+    align-items: center;
+}
+
+.matrix-column {
+    color: #00ff00;
+    font-family: 'Courier New', monospace;
+    font-size: 1.2rem;
+    animation: matrixRain 3s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes matrixRain {
+    0% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    border-top: 2px solid #00ff00;
+    margin-top: 50px;
+    color: #888;
+}
+
+.footer p {
+    margin: 10px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .logo h1 {
+        font-size: 2rem;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .terminal {
+        margin: 20px 10px;
+    }
+}
+
+/* Additional Security-themed Styles */
+.glitch {
+    animation: glitch 0.3s infinite;
+}
+
+@keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(-2px, -2px); }
+    60% { transform: translate(2px, 2px); }
+    80% { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+}
+
+/* Scroll animations */
+@keyframes slideInFromLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.slide-in {
+    animation: slideInFromLeft 0.8s ease-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ff00;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00cc00;
+}
+
+/* Selection styling */
+::selection {
+    background: rgba(0, 255, 0, 0.3);
+    color: #fff;
+}
+
+
+/* ==========================================
+   HIDDEN FLAG: CTF{1nsp3ct_th3_c0d3_l1k3_4_pr0}
+   ========================================== */
